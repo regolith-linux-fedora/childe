@@ -13,10 +13,16 @@ BuildRequires:  make
 BuildRequires:  cargo
 BuildRequires:  rust
 
+Recommends:     (xrdb and xset and xrandr)
 
 %description
 An wm utility intended to be called by keybinding
 to open next available empty workspace.
+
+With --workspace-names it keeps running and keeps every
+workspace's name showing the apps on it, in sway and i3.
+In i3 it reads its resources with xrdb, from
+x11-xserver-utils.
 
 %prep
 %autosetup -n %{name}-%{version}
@@ -35,5 +41,5 @@ to open next available empty workspace.
 %files -f childe.files
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
+* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
