@@ -8,7 +8,8 @@ Homepage: https://regolith-desktop.com
 
 Package: childe
 Architecture: any
-Depends: ${misc:Depends}
+Depends: ${misc:Depends},
+ trawld
 Recommends: x11-xserver-utils
 Description: Utility to open next workspace
  An wm utility intended to be called by keybinding
@@ -16,5 +17,5 @@ Description: Utility to open next workspace
  .
  With --workspace-names it keeps running and keeps every
  workspace's name showing the apps on it, in sway and i3.
- In i3 it reads its resources with xrdb, from
- x11-xserver-utils.
+ In sway it reads its resources from trawld. In i3 it
+ reads them with xrdb, from x11-xserver-utils.
