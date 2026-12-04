@@ -13,6 +13,7 @@ BuildRequires:  make
 BuildRequires:  cargo
 BuildRequires:  rust
 
+Requires:       trawld
 Recommends:     (xrdb and xset and xrandr)
 
 %description
@@ -21,8 +22,8 @@ to open next available empty workspace.
 
 With --workspace-names it keeps running and keeps every
 workspace's name showing the apps on it, in sway and i3.
-In i3 it reads its resources with xrdb, from
-x11-xserver-utils.
+In sway it reads its resources from trawld. In i3 it
+reads them with xrdb, from x11-xserver-utils.
 
 %prep
 %autosetup -n %{name}-%{version}
@@ -41,5 +42,5 @@ x11-xserver-utils.
 %files -f childe.files
 
 %changelog
-* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
+* Fri Dec 04 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
