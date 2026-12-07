@@ -32,6 +32,9 @@ reads them with xrdb, from x11-xserver-utils.
 %set_build_flags
 %make_build -f fedora/Makefile build
 
+%check
+make -f fedora/Makefile check
+
 %install
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 # single-binary compiled package: own everything the build installed
@@ -42,5 +45,5 @@ reads them with xrdb, from x11-xserver-utils.
 %files -f childe.files
 
 %changelog
-* Fri Dec 04 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
+* Mon Dec 07 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.5-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
